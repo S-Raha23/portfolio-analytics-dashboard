@@ -5,13 +5,13 @@ A full-stack **Market Insights & Portfolio Analytics Dashboard** built using **R
 This project focuses on **clean UI/UX**, **meaningful financial insights**, and **robust frontend–backend integration**, following modern fintech design patterns.
 
 ## 🖼️ Portfolio Performance
-![Portfolio Performance](screenshots\Portfolio Performance.jpeg)
+![Portfolio Performance](screenshots/Portfolio_Performance.jpeg)
 
 ## 🖼️ Individual Asset Performance
-![Individual Asset Performance](screenshots\Individual Asset Performance.jpeg)
+![Individual Asset Performance](screenshots/Individual_Asset_Performance.jpeg)
 
 ## 🖼️ Return Contribution and Explore Assets 
-![Return Contribution and Explore Assets](screenshots\Return Contribution and Explore Assets.jpeg)
+![Return Contribution and Explore Assets](screenshots/Return_Contribution_and_Explore_Assets.jpeg)
 
 
 ---
