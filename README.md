@@ -1,65 +1,68 @@
-📊 Market Insights & Portfolio Analytics Dashboard
+# 📊 Market Insights & Portfolio Analytics Dashboard
 
-A full-stack Market Insights & Portfolio Analytics Dashboard built using React and FastAPI, leveraging real market data from Yahoo Finance to construct and analyze an equal-weighted investment portfolio.
+A full-stack **Market Insights & Portfolio Analytics Dashboard** built using **React** and **FastAPI**, leveraging real market data from **Yahoo Finance** to construct and analyze an **equal-weighted investment portfolio**.
 
-This project focuses on clean UI/UX, meaningful financial insights, and robust frontend–backend integration.
+This project focuses on **clean UI/UX**, **meaningful financial insights**, and **robust frontend–backend integration**, following modern fintech design patterns.
 
-🚀 Project Overview
+## 🖼️ Portfolio Performance
+![Portfolio Performance](screenshots\Portfolio Performance.jpeg)
 
-The application fetches 5 years of historical OHLC stock data, builds an equal-weighted portfolio of 10 assets, and provides interactive visualizations to help users understand:
+## 🖼️ Individual Asset Performance
+![Individual Asset Performance](screenshots\Individual Asset Performance.jpeg)
 
-Portfolio growth over time
+## 🖼️ Return Contribution and Explore Assets 
+![Return Contribution and Explore Assets](screenshots\Return Contribution and Explore Assets.jpeg)
 
-Asset weight distribution
 
-Individual asset contribution to returns
+---
 
-Overall portfolio performance trends
+## 🚀 Project Overview
 
-The dashboard is fully responsive and designed with a customer-friendly UX, following modern fintech UI patterns.
+The application fetches **5 years of historical OHLC stock data**, builds an **equal-weighted portfolio of 10 assets**, and provides interactive visualizations to help users understand:
 
-🎯 Objectives
+- Portfolio growth over time  
+- Asset weight distribution  
+- Individual asset contribution to returns  
+- Overall portfolio performance trends  
 
-Use real market data to generate portfolio insights
+The dashboard is fully responsive and designed with a **customer-friendly UX**, making insights easy to explore and interpret.
 
-Demonstrate frontend fundamentals with strong visual hierarchy
+---
 
-Build meaningful financial analytics, not just charts
+## 🎯 Objectives
 
-Showcase full-stack capability with clean architecture
+- Use real market data to generate actionable portfolio insights  
+- Demonstrate frontend fundamentals with strong visual hierarchy  
+- Build meaningful financial analytics (not just charts)  
+- Showcase full-stack capability with clean architecture  
+- Focus on usability, responsiveness, and clarity  
 
-Focus on usability, responsiveness, and clarity
+---
 
-🧱 Tech Stack
-Frontend
+## 🧱 Tech Stack
 
-React.js (Vite)
+### Frontend
+- React.js (Vite)
+- Recharts (data visualization)
+- CSS Grid & Flexbox (responsive layouts)
+- React Router
 
-Recharts for data visualization
+### Backend
+- FastAPI (Python)
+- Pandas & NumPy
+- yfinance (Yahoo Finance)
+- REST APIs
 
-CSS Grid & Flexbox for responsive layouts
+### Data
+- 5 years of historical OHLC stock data
+- CSV-based storage for transparency and reproducibility
 
-React Router for navigation
+---
 
-Backend
+## 📂 Project Structure
 
-FastAPI (Python)
-
-Pandas & NumPy for data processing
-
-yfinance for Yahoo Finance data
-
-REST APIs
-
-Data
-
-5 years of OHLC stock data
-
-CSV-based data storage for transparency and reproducibility
-
-📂 Project Structure
+```text
 spring-street/
-│
 ├── frontend/
 │   ├── src/
 │   │   ├── charts/              # Reusable chart components
@@ -88,7 +91,9 @@ spring-street/
 │
 └── README.md
 
-📈 Portfolio Details
+
+
+Portfolio Details
 
 Portfolio Type: Equal-weighted
 
@@ -133,13 +138,13 @@ Asset weight distribution
 
 Visualizations
 
-📉 Line chart: 5-year portfolio performance
+Line chart: 5-year portfolio performance
 
-🥧 Pie chart: Asset weight allocation
+Pie chart: asset weight allocation
 
-📊 Bar chart: Return contribution by asset
+Bar chart: return contribution by asset
 
-📋 Scrollable asset explorer for quick navigation
+Scrollable asset explorer for quick navigation
 
 UX / Design
 
@@ -213,64 +218,3 @@ Endpoint	Description
 /portfolio/contribution	Asset-level return contribution
 /assets	Asset metadata
 /asset/{ticker}	Individual asset details
-🖼️ Screenshots
-
-📌 Add screenshots here before submission
-
-Suggested screenshots:
-
-Full dashboard view (desktop)
-
-Portfolio performance chart
-
-Asset allocation pie chart
-
-Return contribution bar chart
-
-Example:
-
-/screenshots/dashboard.png
-/screenshots/performance.png
-
-🎯 Evaluation Criteria Alignment
-Evaluation Area	How it is Addressed
-UI/UX Quality	Responsive layout, sticky insights panel, clean hierarchy
-Data Visualization	Clear, meaningful charts using real data
-Frontend Fundamentals	Component-based React architecture
-Backend Integration	FastAPI REST APIs
-Code Quality	Modular, readable, scalable structure
-🧩 Design Choices
-
-Equal-weighted portfolio for simplicity and interpretability
-
-CSV storage for transparency and reproducibility
-
-Sticky insights panel to improve navigation UX
-
-No hardcoded analytics – fully data-driven
-
-🚀 Future Improvements
-
-Dark mode toggle
-
-Sector-wise analysis
-
-CAGR, volatility, Sharpe ratio
-
-Portfolio rebalancing simulation
-
-Deployment (Vercel + Render)
-
-👤 Author
-
-Soubhagya Raha
-
-This project demonstrates:
-
-Full-stack development
-
-Financial data analysis
-
-Strong UX and design sensibility
-
-Clean, production-style architecture
