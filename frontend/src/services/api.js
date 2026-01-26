@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_BASE_URL = "http://127.0.0.1:8000";
+const BASE_URL = "https://spring-street-assignment.onrender.com";
 
 export const fetchPortfolioMetrics = async () => {
   const response = await axios.get(`${API_BASE_URL}/portfolio/metrics`);
