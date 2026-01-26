@@ -1,0 +1,174 @@
+/* =========================
+   RESET & ROOT
+   ========================= */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  color: #0f172a;
+}
+
+/* =========================
+   TYPOGRAPHY
+   ========================= */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+p {
+  color: #475569;
+  margin: 0;
+}
+
+/* =========================
+   PAGE CONTAINER
+   ========================= */
+.page-container {
+  width: 100vw;
+  padding: 24px 40px;
+}
+
+/* =========================
+   CARD
+   ========================= */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   METRICS
+   ========================= */
+.metric-label {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.metric-value {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-top: 6px;
+  letter-spacing: -0.5px;
+}
+
+/* =========================
+   LINKS
+   ========================= */
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   DASHBOARD GRID (CORE UX)
+   ========================= */
+
+/* Mobile */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  width: 100%;
+}
+
+/* Laptop and above */
+@media (min-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+}
+
+/* Left & right column stacks */
+.card-stack {
+  display: grid;
+  gap: 24px;
+}
+
+/* =========================
+   STICKY RIGHT PANEL (UX WIN)
+   ========================= */
+.sticky-panel {
+  position: sticky;
+  top: 24px;
+  height: fit-content;
+}
+
+/* =========================
+   CHART CONTAINER
+   ========================= */
+.chart-container {
+  width: 100%;
+  height: 420px;
+  padding-top: 8px;
+}
+
+/* =========================
+   EXPLORE ASSETS (SCROLLABLE)
+   ========================= */
+.asset-list {
+  max-height: 220px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.asset-list-item {
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  background: #f8fafc;
+  transition: background 0.2s ease;
+}
+
+.asset-list-item:hover {
+  background: #eef2ff;
+}
+
+/* Scrollbar polish */
+.asset-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.asset-list::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 10px;
+}

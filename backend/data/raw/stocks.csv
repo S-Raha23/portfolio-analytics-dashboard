@@ -1,0 +1,11 @@
+ticker,name,sector,exchange,currency
+AAPL,Apple Inc,Technology,NASDAQ,USD
+MSFT,Microsoft Corp,Technology,NASDAQ,USD
+GOOGL,Alphabet Inc,Technology,NASDAQ,USD
+AMZN,Amazon.com Inc,Consumer Discretionary,NASDAQ,USD
+META,Meta Platforms Inc,Technology,NASDAQ,USD
+NVDA,NVIDIA Corp,Technology,NASDAQ,USD
+TSLA,Tesla Inc,Consumer Discretionary,NASDAQ,USD
+JPM,JPMorgan Chase & Co,Financials,NYSE,USD
+JNJ,Johnson & Johnson,Healthcare,NYSE,USD
+SPY,SPDR S&P 500 ETF,Index,NYSE,USD

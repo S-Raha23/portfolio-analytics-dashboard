@@ -1,0 +1,11 @@
+ticker,weight,allocation_type
+AAPL,0.1,equal
+MSFT,0.1,equal
+GOOGL,0.1,equal
+AMZN,0.1,equal
+META,0.1,equal
+NVDA,0.1,equal
+TSLA,0.1,equal
+JPM,0.1,equal
+JNJ,0.1,equal
+SPY,0.1,equal
