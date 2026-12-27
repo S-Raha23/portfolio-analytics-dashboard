@@ -62,7 +62,7 @@ The dashboard is fully responsive and designed with a **customer-friendly UX**, 
 ## 📂 Project Structure
 
 ```text
-spring-street/
+portfolio-analytics-dashboard/
 ├── frontend/
 │   ├── src/
 │   │   ├── charts/              # Reusable chart components
